@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
 import './Signup.css';
 import { signupUser } from '../../../api/authAPI';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate , Link} from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import { setUser } from '../../../redux/authSlice';
 import { getCurrentUser } from '../../../api/authAPI';
+
 
 const Signup = () => {
     const [name, setName] = useState('');
@@ -108,7 +109,7 @@ dispatch(setUser(userData.user));
                 </form>
 
                 <p className="auth-switch">
-                    Already have an account? <span>Login</span>
+                    Already have an account? <Link to="/login">Login</Link>
                 </p>
 
             </div>

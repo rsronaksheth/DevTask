@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.main-inp{
+    background-color: #1C2541;
+    min-height: 90vh;
+    color: #AAB3C7;
+}
+
+h1{
+    color: white;
+}
+
+.titlespace{
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    padding-left: 35vw;
+}
+
+.typing-text{
+    font-family: 'Nunito', sans-serif;
+    color: white;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #5BC4BE;
+    animation: typing 7s steps(26) infinite,
+               cursor 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    35% {
+        width: 26ch;
+    }
+    55% {
+        width: 26ch;
+    }
+    90% {
+        width: 0;
+    }
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes cursor {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.tasks{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4vh 2vw;
+    padding: 2vh 4vw;
+}
+
+.task{
+    width: 20vw;
+    background-color: #3A506B;
+    border-radius: 10px;
+    padding: 2vh 1vw;
+    min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    box-sizing: border-box;
+}
+
+.task-header{
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+.task-header h3{
+    color: white;
+    font-family: 'Nunito', sans-serif;
+}
+
+.task-status{
+    color: #5BC4BE;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.task-desc{
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.subtasks{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2vh;
+}
+
+.subtasks h4{
+    color: white;
+}
+
+.subtasks label{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.subtasks input{
+    accent-color: #5BC4BE;
+}
+
+.task-footer{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.task-footer button{
+    width: 5vw;
+    height: 4vh;
+    cursor: pointer;
+}
+
+.edit-btn{
+    background-color: #5BC4BE;
+}
+
+.delete-btn{
+    background-color: #E07A7A;
+}

@@ -1,0 +1,16 @@
+/* Reuse the existing Login.css styles */
+@import './Login.css';
+
+/* Small adjustment for the additional signup fields */
+.auth-card {
+    max-width: 450px;
+    padding: 35px 40px;
+}
+
+.auth-brand {
+    margin-bottom: 25px;
+}
+
+.auth-form {
+    gap: 15px;
+}

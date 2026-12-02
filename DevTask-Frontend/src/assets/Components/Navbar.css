@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap');
+*{
+    margin: 0;
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.main{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    background-color: #0B132B;
+    color: white;
+}
+
+.logo{
+    background-image: url("image1.png");
+    height: 9vh;
+    width: 17vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* .Inprogress-btn{
+    margin-left: 20vw;
+}
+
+.todo-btn{
+    margin-left: 4vw;
+}
+
+.done-btn{
+    margin-left: 4vw;
+}
+
+.addTask-btn{
+    margin-left: 20vw;
+}
+button{
+    background-color: #5BC4BE;
+    height: 5vh;
+    width: 8vw;
+    border-radius: 8px;
+    font-family: 'Nunito', sans-serif;
+} */
+
+.nav-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 5vh;
+    width: 8vw;
+    border-radius: 8px;
+
+    background-color: transparent;
+    color: #AAB3C7;
+
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: #1C2541;
+    color: white;
+}
+
+.nav-btn.active {
+    background-color: #1C2541;
+    color: white;
+}
+
+button{
+    margin-left: 20vw;
+    height: 5vh;
+    width: 8vw;
+    border-radius: 8px;
+    font-family: 'Nunito', sans-serif;
+    background-color: #5BC4BE;
+     cursor: pointer;
+}
+
+.leftmost{
+    margin-left: 20vw;
+}

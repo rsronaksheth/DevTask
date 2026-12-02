@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap');
+*{
+    margin: 0;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+.main-td{
+    background-color: #1C2541;
+    min-height: 90vh;
+}
+
+.para{
+    color: #AAB3C7;
+    margin-left: 9vw;
+}
+
+.titlespace-td{
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    padding-left: 35vw;
+}
+
+.typing-text-td{
+    font-family: 'Nunito', sans-serif;
+    color: white;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #5BC4BE;
+    animation: typing 9s steps(36) infinite,
+               cursor 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    35% {
+        width: 36ch;
+    }
+    55% {
+        width: 36ch;
+    }
+    90% {
+        width: 0;
+    }
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes cursor {
+    50% {
+        border-color: transparent;
+    }
+}

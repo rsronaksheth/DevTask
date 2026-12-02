@@ -1,0 +1,71 @@
+.modal-overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(0,0,0,0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box{
+    width: 35vw;
+    background-color: #3A506B;
+    color: #AAB3C7;
+    padding: 3vh 2vw;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+}
+
+.modal-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2{
+    color: white;
+    font-family: 'Nunito', sans-serif;
+}
+
+.modal-body{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+}
+
+.modal-body label{
+    color: white;
+    font-weight: 600;
+}
+
+.modal-body input,
+.modal-body textarea{
+    background-color: #1C2541;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.modal-body textarea{
+    resize: vertical;
+    min-height: 80px;
+}
+
+.modal-footer{
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.modal-footer button{
+    width: 8vw;
+    cursor: pointer;
+}
